@@ -122,7 +122,7 @@ section:has(#em) button{display:block}
 
 <section style="background: #1E1610; color: #F5F0E7">
 <div style="position: relative; overflow: hidden">
-<video src="assets/reel3.mp4" poster="assets/reel3-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-hidden="true" style="width: 100%; height: auto; display: block"></video>
+<video src="assets/loop3.mp4" poster="assets/reel3-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-hidden="true" style="width: 100%; height: auto; display: block"></video>
 <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(20,14,10,0) 88%, #1E1610 100%); pointer-events: none"></div>
 </div>
 <div style="padding: 6px 22px 22px"><p class="eyebrow" style="color: #D9B98A">The shop</p><h2 style="margin: 0 0 14px; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Where it all gets built</h2></div>
@@ -164,6 +164,7 @@ function btn(v){if(v._b)return;var b=document.createElement('button');b.type='bu
 function go(v){v.muted=true;v.setAttribute('muted','');v.playsInline=true;var p=v.play();if(p&&p.then)p.then(function(){if(v._b){v._b.remove();v._b=null}}).catch(function(){btn(v)});}
 vs.forEach(function(v){v.addEventListener('playing',function(){if(v._b){v._b.remove();v._b=null}});go(v);});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.target.paused)go(e.target)})},{threshold:.25});vs.forEach(function(v){io.observe(v)});}
+setTimeout(function(){vs.forEach(function(v){if(v.paused)btn(v)})},1500);
 var once=function(){vs.forEach(function(v){if(v.paused)go(v)});window.removeEventListener('touchstart',once);window.removeEventListener('click',once)};window.addEventListener('touchstart',once,{passive:true});window.addEventListener('click',once);
 })();
 </script>

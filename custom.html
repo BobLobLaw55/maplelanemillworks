@@ -81,7 +81,7 @@ section:has(#em) button{display:block}
 <nav aria-label="Main" style="display: flex; justify-content: center; gap: 16px; padding: 0 8px; overflow-x: auto; border-top: 1px solid #3A2C20"><a href="index.html" style="flex: none; padding: 13px 2px 11px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B8A992; border-bottom: 2px solid transparent">Home</a><a href="shop.html" style="flex: none; padding: 13px 2px 11px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B8A992; border-bottom: 2px solid transparent">Shop</a><a href="gallery.html" style="flex: none; padding: 13px 2px 11px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B8A992; border-bottom: 2px solid transparent">Gallery</a><a href="about.html" style="flex: none; padding: 13px 2px 11px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B8A992; border-bottom: 2px solid transparent">Story</a><a href="custom.html" style="flex: none; padding: 13px 2px 11px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F5F0E7; border-bottom: 2px solid #D9B98A">Custom</a></nav>
 </header>
 <section style="background: #2B2118; color: #F5F0E7; padding: 0 0 28px">
-<video src="assets/reel2.mp4" poster="assets/reel2-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width: 100%; height: auto; display: block"></video>
+<video src="assets/loop2.mp4" poster="assets/reel2-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width: 100%; height: auto; display: block"></video>
 <div style="padding: 22px 20px 0; display: flex; flex-direction: column; gap: 12px">
 <h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 32px; line-height: 1.1">Built for your house, not off a shelf.</h1>
 <p style="margin: 0; color: #E6DCCB; line-height: 1.55">Kitchens, vanities, bars, tables and doors, in the same hardwood as our boards.</p>
@@ -137,6 +137,7 @@ function btn(v){if(v._b)return;var b=document.createElement('button');b.type='bu
 function go(v){v.muted=true;v.setAttribute('muted','');v.playsInline=true;var p=v.play();if(p&&p.then)p.then(function(){if(v._b){v._b.remove();v._b=null}}).catch(function(){btn(v)});}
 vs.forEach(function(v){v.addEventListener('playing',function(){if(v._b){v._b.remove();v._b=null}});go(v);});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.target.paused)go(e.target)})},{threshold:.25});vs.forEach(function(v){io.observe(v)});}
+setTimeout(function(){vs.forEach(function(v){if(v.paused)btn(v)})},1500);
 var once=function(){vs.forEach(function(v){if(v.paused)go(v)});window.removeEventListener('touchstart',once);window.removeEventListener('click',once)};window.addEventListener('touchstart',once,{passive:true});window.addEventListener('click',once);
 })();
 </script>
