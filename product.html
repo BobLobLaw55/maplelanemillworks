@@ -17,6 +17,47 @@ a{color:#2B2118}a:hover{color:#6B4A2B}
 .btn{display:block;text-align:center;text-decoration:none;padding:15px;border-radius:4px;font-weight:600;font-size:16px}
 .ib{display:flex;align-items:center;justify-content:center;width:44px;height:44px;background:none;border:0;color:#2B2118;text-decoration:none;padding:0}
 .chip{flex:none;min-height:42px;padding:0 16px;border-radius:21px;border:1.5px solid #A8957F;background:#FFFDF8;color:#2B2118;font:500 14px Inter,sans-serif;cursor:pointer}.chip.sq{border-radius:4px;min-height:44px}.chip.on{background:#2B2118;color:#F5F0E7;border-color:#2B2118}
+@media (min-width: 960px){
+body>div[style*="max-width: 560px"]{max-width:none!important}
+header{display:flex!important;align-items:center;justify-content:space-between;padding:4px max(32px,calc((100vw - 1200px)/2))!important}
+header>div{padding:6px 0!important;order:0}
+header>div>a[aria-label="Cart"]{display:none!important}
+header nav{justify-content:flex-end!important;gap:34px!important;padding:0!important;overflow:visible!important}
+header nav a{font-size:15px!important;padding:24px 2px 22px!important}
+main,section{box-sizing:border-box}
+section{padding-left:max(32px,calc((100vw - 1200px)/2))!important;padding-right:max(32px,calc((100vw - 1200px)/2))!important}
+section:has(> div > video){display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:56px;padding-top:56px!important;padding-bottom:56px!important}
+section:has(> div > video)>div:first-child{height:620px!important;border-radius:6px}
+section:has(> div > video)>div:first-child>div{display:none}
+section:has(> div > video)>div:last-child{padding:0!important}
+section>div.snap,section>.mq{margin-left:calc(-1 * max(32px,calc((100vw - 1200px)/2)));margin-right:calc(-1 * max(32px,calc((100vw - 1200px)/2)))}
+.snap{padding-left:max(32px,calc((100vw - 1200px)/2))!important;padding-right:max(32px,calc((100vw - 1200px)/2))!important}
+section>div[style*="padding: 0 20px"],section>div[style*="padding: 18px 20px 0"]{padding-left:0!important;padding-right:0!important}
+h1{font-size:clamp(40px,4vw,58px)!important}
+h2{font-size:clamp(28px,2.6vw,38px)!important}
+[style*="grid-template-columns: repeat(2, minmax(0, 1fr))"]{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+[style*="grid-template-columns: repeat(2, minmax(0, 1fr))"] img[style*="height: 140px"],[style*="grid-template-columns: repeat(2, minmax(0, 1fr))"] img[style*="height: 160px"],[style*="grid-template-columns: repeat(2, minmax(0, 1fr))"] img[style*="height: 150px"]{height:230px!important}
+[style*="grid-template-columns: repeat(2, minmax(0, 1fr))"]>a[style*="height: 190px"]{height:300px!important}
+figure[data-tag] img{height:260px!important}
+figure[data-tag][style*="grid-column: 1 / -1"]{grid-column:span 2!important}
+figure[data-tag][style*="grid-column: 1 / -1"] img{height:260px!important}
+div[style*="justify-content: space-around"]{justify-content:center!important;gap:28px!important;font-size:13px!important}
+footer{padding-left:max(32px,calc((100vw - 1200px)/2))!important;padding-right:max(32px,calc((100vw - 1200px)/2))!important}
+div[style*="position: sticky; top: 102px"]{top:76px!important;padding-left:max(32px,calc((100vw - 1200px)/2))!important}
+section[style*="height: 340px"]{height:460px!important}
+section[style*="height: 340px"]>div:last-child{padding-left:max(32px,calc((100vw - 1200px)/2))!important}
+}
+@media (min-width: 960px){
+.pd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;padding:24px max(32px,calc((100vw - 1200px)/2)) 40px;align-items:start}
+.pd-media>img:first-child{height:560px!important;border-radius:6px}
+.pd>section{padding:0!important}
+div[style*="position: sticky; bottom: 0"]{max-width:520px;margin-left:auto;margin-right:max(32px,calc((100vw - 1200px)/2));border:1px solid #DCCFBC;border-radius:6px 6px 0 0}
+}
+@media (min-width: 960px){
+body>div>div[style*="font-size: 13px; color: #5A4A3C"]{padding-left:max(32px,calc((100vw - 1200px)/2))!important}
+section:has(#em) input,section:has(#em) button{max-width:460px}
+section:has(#em) button{display:block}
+}
 </style>
 
 </head>
@@ -30,13 +71,13 @@ a{color:#2B2118}a:hover{color:#6B4A2B}
 <nav aria-label="Main" style="display: flex; justify-content: space-between; gap: 18px; padding: 0 20px; overflow-x: auto"><a href="index.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Home</a><a href="shop.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #F5F0E7; border-bottom: 2px solid #D9B98A">Shop</a><a href="gallery.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Gallery</a><a href="about.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Story</a><a href="custom.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Custom</a></nav>
 </header>
 <div style="padding: 10px 20px; font-size: 13px; color: #5A4A3C"><a href="shop.html">Shop</a> / <a href="serving-trays.html">Serving Trays</a></div>
-<img src="assets/t-walnut.jpg" alt="Black walnut serving tray" style="width: 100%; height: 340px; object-fit: cover; display: block">
+<div class="pd"><div class="pd-media"><img src="assets/t-walnut.jpg" alt="Black walnut serving tray" style="width: 100%; height: 340px; object-fit: cover; display: block">
 <div style="display: flex; gap: 8px; padding: 10px 20px; overflow-x: auto">
 <img src="assets/t-walnut-1.jpg" alt="Tray styled with flowers" style="flex: 0 0 64px; width: 64px; height: 64px; object-fit: cover; display: block"><img src="assets/t-walnut-2.jpg" alt="Tray with brass handles" style="flex: 0 0 64px; width: 64px; height: 64px; object-fit: cover; display: block">
 <a href="https://www.facebook.com/share/r/1CgJGa79PY/" class="ph phd" style="flex: 0 0 64px; height: 64px; font-size: 10px; text-decoration: none">▶ Video</a>
 </div>
 
-<section style="padding: 8px 20px 24px; display: flex; flex-direction: column; gap: 14px">
+</div><section style="padding: 8px 20px 24px; display: flex; flex-direction: column; gap: 14px">
 <h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Black Walnut Serving Tray</h1>
 <div style="display: flex; align-items: baseline; gap: 10px"><span id="pr" style="font-size: 24px; font-weight: 600">$85</span><s id="was" style="color: #6E5E50">$150</s><span id="save" style="background: #2B2118; color: #F5F0E7; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 3px">SAVE $65</span></div>
 <div style="font-size: 14px; color: #5A4A3C">★★★★★ [X] reviews</div>
@@ -54,7 +95,7 @@ a{color:#2B2118}a:hover{color:#6B4A2B}
 <details style="border-top: 1px solid #DCCFBC; padding-top: 12px"><summary style="font-weight: 600; min-height: 32px">Size &amp; details</summary><p style="color: #5A4A3C">12 x 16 or 16 x 20 in · Solid black walnut · [FINISH]</p></details>
 <details style="border-top: 1px solid #DCCFBC; padding-top: 12px"><summary style="font-weight: 600; min-height: 32px">Care</summary><p style="color: #5A4A3C">Hand wash, dry right away, oil now and then.</p></details>
 <details style="border-top: 1px solid #DCCFBC; padding-top: 12px"><summary style="font-weight: 600; min-height: 32px">Every piece is one of a kind</summary><p style="color: #5A4A3C">Grain varies board to board. Yours will look a little different.</p></details>
-</section>
+</section></div>
 
 <section style="padding: 0 0 24px">
 <h2 style="margin: 0 20px 12px; font-family: Fraunces, serif; font-weight: 600; font-size: 22px">Same tray, other woods</h2>
