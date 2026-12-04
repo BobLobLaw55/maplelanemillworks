@@ -137,5 +137,6 @@ section:has(#em) button{display:block}
 </footer>
 </div>
 <script>document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const f=b.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));document.querySelectorAll('[data-tag]').forEach(a=>{a.style.display=(f==='All'||a.dataset.tag===f)?'':'none';});});</script>
+
 </body>
 </html>

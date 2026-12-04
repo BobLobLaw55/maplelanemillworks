@@ -129,5 +129,6 @@ section:has(#em) button{display:block}
 </footer>
 </div>
 <script>let n=0;const $=i=>document.getElementById(i);document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));$('pr').textContent=b.dataset.p;$('pr2').textContent=b.dataset.p;$('was').textContent=b.dataset.w;$('save').textContent=b.dataset.s;});$('add').onclick=e=>{n++;e.target.textContent='Added ('+n+') — add another';};</script>
+
 </body>
 </html>

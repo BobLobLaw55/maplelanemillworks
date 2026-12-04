@@ -159,5 +159,13 @@ section:has(#em) button{display:block}
 </footer>
 </div>
 
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video'));if(!vs.length)return;
+function btn(v){if(v._b)return;var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Play video');b.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="#1E1610" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';b.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;border:0;background:#D9B98A;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;box-shadow:0 6px 20px rgba(0,0,0,.35)';b.onclick=function(){v.muted=true;v.play().then(function(){b.remove();v._b=null});};v.parentNode.style.position='relative';v.parentNode.appendChild(b);v._b=b;}
+function go(v){v.muted=true;v.setAttribute('muted','');v.playsInline=true;var p=v.play();if(p&&p.then)p.then(function(){if(v._b){v._b.remove();v._b=null}}).catch(function(){btn(v)});}
+vs.forEach(function(v){v.addEventListener('playing',function(){if(v._b){v._b.remove();v._b=null}});go(v);});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.target.paused)go(e.target)})},{threshold:.25});vs.forEach(function(v){io.observe(v)});}
+var once=function(){vs.forEach(function(v){if(v.paused)go(v)});window.removeEventListener('touchstart',once);window.removeEventListener('click',once)};window.addEventListener('touchstart',once,{passive:true});window.addEventListener('click',once);
+})();
+</script>
 </body>
 </html>
