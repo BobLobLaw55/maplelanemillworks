@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serving Trays — Maple Lane Millworks</title>
+<meta name="description" content="Handmade cutting boards, serving trays and custom millwork from Maple Lane Millworks in Athens, PA.">
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:21px;border:1.5px solid #A8957F;background:#FFFDF8;color:#2B2118;font:500 14px Inter,sans-serif;cursor:pointer}.chip.sq{border-radius:4px;min-height:44px}.chip.on{background:#2B2118;color:#F5F0E7;border-color:#2B2118}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5F0E7}
+a{color:#2B2118}a:hover{color:#6B4A2B}
+.ph{background:repeating-linear-gradient(135deg,#C9A57A 0 14px,#BF9A6D 14px 28px);border:2px dashed #6B4A2B;display:flex;align-items:center;justify-content:center;text-align:center;color:#2B2118;font:600 12px Inter,sans-serif;padding:8px;box-sizing:border-box}
+.phd{background:repeating-linear-gradient(135deg,#3A2C20 0 14px,#33271C 14px 28px);border:2px dashed #C9A57A;color:#F5F0E7}
+.btn{display:block;text-align:center;text-decoration:none;padding:15px;border-radius:4px;font-weight:600;font-size:16px}
+.ib{display:flex;align-items:center;justify-content:center;width:44px;height:44px;background:none;border:0;color:#2B2118;text-decoration:none;padding:0}
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:21px;border:1.5px solid #A8957F;background:#FFFDF8;color:#2B2118;font:500 14px Inter,sans-serif;cursor:pointer}.chip.sq{border-radius:4px;min-height:44px}.chip.on{background:#2B2118;color:#F5F0E7;border-color:#2B2118}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;gap:14px;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mq-track,.mq:active .mq-track{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.snap{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;scrollbar-width:none}
+.snap::-webkit-scrollbar{display:none}
+.snap>*{scroll-snap-align:start;flex:none}
+.eyebrow{margin:0 0 8px;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A5A1E}
+</style>
+
+</head>
+<body>
+<div style="width: 390px; font-family: Inter, sans-serif; color: #2B2118; background: #F5F0E7">
+<header style="position: sticky; top: 0; z-index: 5; background: #2B2118; border-bottom: 1px solid #3A2C20; display: flex; align-items: center; justify-content: space-between; padding: 6px 8px">
+<button type="button" class="ib" aria-label="Menu" style="color: #F5F0E7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a href="index.html" style="display: block; line-height: 0" aria-label="Maple Lane Millworks home"><img src="assets/logo.png" alt="Maple Lane Millworks" style="height: 54px; width: auto; display: block"></a>
+<a href="product.html" class="ib" aria-label="Cart" style="color: #F5F0E7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
+</header>
+<div style="padding: 12px 20px 0; font-size: 13px; color: #5A4A3C"><a href="shop.html">Shop</a> / Kitchen &amp; Serving</div>
+<section style="padding: 10px 20px 0">
+<h1 style="margin: 0 0 6px; font-family: Fraunces, serif; font-weight: 600; font-size: 32px">Serving Trays</h1>
+<p style="margin: 0; color: #5A4A3C; font-size: 15px; line-height: 1.5">The same handmade tray in seven woods. Two sizes, 12x16 and 16x20, and most come in five finishes.</p>
+</section>
+
+<div style="position: sticky; top: 57px; z-index: 4; background: #F5F0E7; display: flex; gap: 8px; overflow-x: auto; padding: 14px 20px; border-bottom: 1px solid #DCCFBC">
+<button type="button" class="chip on" data-f="All">All woods</button>
+<button type="button" class="chip" data-f="Dark">Dark</button>
+<button type="button" class="chip" data-f="Medium">Medium</button>
+<button type="button" class="chip" data-f="Light">Light</button>
+</div>
+<div style="padding: 10px 20px 0; font-size: 13px; color: #5A4A3C"><span id="count">7</span> trays · Prices for 12x16</div>
+
+<section style="padding: 12px 20px 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px">
+<a href="product.html" data-tag="Dark" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-walnut.jpg" alt="Black walnut serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Black Walnut</strong><span style="font-size: 14px"><b>$85</b> <s style="color: #6E5E50">$150</s></span></a>
+<a href="product.html" data-tag="Dark" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-sapele.jpg" alt="Ribbon sawn sapele serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Ribbon Sawn Sapele</strong><span style="font-size: 14px"><b>$70</b> <s style="color: #6E5E50">$120</s></span></a>
+<a href="product.html" data-tag="Medium" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-cherry.jpg" alt="Cherry serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Cherry</strong><span style="font-size: 14px"><b>$60</b> <s style="color: #6E5E50">$85</s></span></a>
+<a href="product.html" data-tag="Medium" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-redoak.jpg" alt="Quarter sawn red oak serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Quarter Sawn Red Oak</strong><span style="font-size: 14px"><b>$65</b> <s style="color: #6E5E50">$90</s></span></a>
+<a href="product.html" data-tag="Light" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-curly.jpg" alt="Curly maple serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Curly Maple</strong><span style="font-size: 14px"><b>$65</b> <s style="color: #6E5E50">$90</s></span></a>
+<a href="product.html" data-tag="Light" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-maple.jpg" alt="Maple serving tray with blue finish" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Maple</strong><span style="font-size: 14px"><b>$65</b> <s style="color: #6E5E50">$90</s></span></a>
+<a href="product.html" data-tag="Light" style="text-decoration: none; display: flex; flex-direction: column; gap: 4px"><img src="assets/t-hickory.jpg" alt="Rustic hickory serving tray" style="width: 100%; height: 160px; object-fit: cover; display: block"><strong style="font-size: 14px">Rustic Hickory</strong><span style="font-size: 14px"><b>$55</b> <s style="color: #6E5E50">$70</s></span></a>
+</section>
+
+<section style="background: #EAE1D2; padding: 24px 20px">
+<h2 style="margin: 0 0 8px; font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Which wood should I pick?</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #5A4A3C"><b>Walnut</b> for a dark, rich look. <b>Cherry</b> darkens beautifully with age. <b>Maple</b> is light and classic, and takes the colored finishes best. <b>Sapele</b> has a striped shimmer. <b>Hickory</b> is rustic and bold.</p>
+</section>
+
+<footer style="background: #2B2118; color: #E6DCCB; padding: 32px 20px; font-size: 14px; line-height: 2">
+<div style="font-family: Fraunces, serif; font-size: 20px; color: #F5F0E7">Maple Lane Millworks</div>
+<div><a href="shop.html" style="color: #E6DCCB">Shop</a> · <a href="custom.html" style="color: #E6DCCB">Custom Work</a> · <a href="about.html" style="color: #E6DCCB">Our Story</a></div>
+<div>maplelanemillworks222@gmail.com · [PHONE] · Athens, PA</div>
+<div>Facebook · Instagram · Shipping · Returns</div>
+</footer>
+</div>
+<script>document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const f=b.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));let n=0;document.querySelectorAll('[data-tag]').forEach(a=>{const show=f==='All'||a.dataset.tag===f;a.style.display=show?'flex':'none';if(show)n++;});document.getElementById('count').textContent=n;});</script>
+</body>
+</html>
