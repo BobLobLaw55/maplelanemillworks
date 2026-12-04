@@ -17,60 +17,92 @@ a{color:#2B2118}a:hover{color:#6B4A2B}
 .btn{display:block;text-align:center;text-decoration:none;padding:15px;border-radius:4px;font-weight:600;font-size:16px}
 .ib{display:flex;align-items:center;justify-content:center;width:44px;height:44px;background:none;border:0;color:#2B2118;text-decoration:none;padding:0}
 .chip{flex:none;min-height:42px;padding:0 16px;border-radius:21px;border:1.5px solid #A8957F;background:#FFFDF8;color:#2B2118;font:500 14px Inter,sans-serif;cursor:pointer}.chip.sq{border-radius:4px;min-height:44px}.chip.on{background:#2B2118;color:#F5F0E7;border-color:#2B2118}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;gap:14px;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mq-track,.mq:active .mq-track{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.snap{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;scrollbar-width:none}
+.snap::-webkit-scrollbar{display:none}
+.snap>*{scroll-snap-align:start;flex:none}
+.eyebrow{margin:0 0 8px;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A5A1E}
 </style>
 
 </head>
 <body>
-<div style="width: 100%; max-width: 560px; margin: 0 auto; font-family: Inter, sans-serif; color: #2B2118; background: #F5F0E7">
-<header style="position: sticky; top: 0; z-index: 5; background: #2B2118; border-bottom: 1px solid #3A2C20; display: flex; align-items: center; justify-content: space-between; padding: 6px 8px">
-<button type="button" class="ib" aria-label="Menu" style="color: #F5F0E7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a href="index.html" style="display: block; line-height: 0" aria-label="Maple Lane Millworks home"><img src="assets/logo.png" alt="Maple Lane Millworks" style="height: 54px; width: auto; display: block"></a>
+<div style="width: 390px; font-family: Inter, sans-serif; color: #2B2118; background: #F5F0E7">
+<header style="position: sticky; top: 0; z-index: 5; background: #2B2118; border-bottom: 1px solid #3A2C20">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 12px 0 16px">
+<a href="index.html" style="display: block; line-height: 0" aria-label="Maple Lane Millworks home"><img src="assets/logo.png" alt="Maple Lane Millworks" style="height: 50px; width: auto; display: block"></a>
 <a href="product.html" class="ib" aria-label="Cart" style="color: #F5F0E7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
+</div>
+<nav aria-label="Main" style="display: flex; justify-content: space-between; gap: 18px; padding: 0 20px; overflow-x: auto"><a href="index.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Home</a><a href="shop.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Shop</a><a href="gallery.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Gallery</a><a href="about.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #F5F0E7; border-bottom: 2px solid #D9B98A">Story</a><a href="custom.html" style="flex: none; padding: 12px 2px 10px; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B8A992; border-bottom: 2px solid transparent">Custom</a></nav>
 </header>
-<img src="assets/p06.jpg" alt="Built-in cabinetry in the Maple Lane shop" style="width: 100%; height: 260px; object-fit: cover; display: block">
-<section style="padding: 24px 20px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6B4A2B">Our story</p>
-<h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 32px; line-height: 1.1">Jacob Brennan's shop in Athens, PA.</h1>
-<p style="margin: 0; line-height: 1.65; color: #5A4A3C">Maple Lane Millworks is a locally owned cabinet-making and architectural millwork shop run by Jacob Brennan. Cabinets, doors, molding and handmade essentials, built for every corner of your home. [JACOB: 2–3 sentences on how and when you started.]</p>
-</section>
-
-<section style="padding: 0 20px 28px">
-<div style="display: flex; gap: 14px; align-items: center; background: #FFFDF8; border: 1px solid #DCCFBC; border-radius: 4px; padding: 12px">
-<img src="assets/maker-saw.jpg" alt="The maker at work in the shop" style="width: 96px; height: 96px; flex: none; border-radius: 50%; object-fit: cover; display: block">
-<div><strong style="font-family: Fraunces, serif; font-size: 18px">Jacob Brennan</strong><div style="font-size: 13px; color: #5A4A3C">Owner &amp; maker</div><div style="font-size: 14px; margin-top: 6px; line-height: 1.4">"[One line in his voice about why he builds.]"</div></div>
+<section style="position: relative; height: 340px; overflow: hidden; color: #F5F0E7; background: #1E1610">
+<img src="assets/g-shop1.jpg" alt="Inside the Maple Lane Millworks shop" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(20,14,10,0.1) 30%, rgba(20,14,10,0.88) 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 22px 26px">
+<p class="eyebrow" style="color: #D9B98A">Our story</p>
+<h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 34px; line-height: 1.1">A small shop in Athens, PA.</h1>
 </div>
 </section>
 
-<section style="background: #2B2118; color: #F5F0E7; padding: 28px 20px">
-<h2 style="margin: 0 0 14px; font-family: Fraunces, serif; font-weight: 600; font-size: 24px">In the shop</h2>
-<video src="assets/reel3.mp4" poster="assets/reel3-poster.jpg" autoplay="" muted="" loop="" playsinline="" controls="" preload="auto" style="width: 100%; height: 200px; height: 520px; object-fit: cover; display: block; background: #2B2118"></video>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px">
-<img src="assets/p15.jpg" alt="Joinery in progress" style="width: 100%; height: 150px; object-fit: cover; display: block">
-<img src="assets/p44.jpg" alt="Finished mudroom lockers" style="width: 100%; height: 150px; object-fit: cover; display: block">
+<section style="padding: 32px 22px 8px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: Fraunces, serif; font-size: 21px; line-height: 1.45">Maple Lane Millworks is a locally owned cabinet-making and architectural millwork shop run by Jacob Brennan.</p>
+<p style="margin: 0; color: #5A4A3C; line-height: 1.7">Cabinets, doors, molding and handmade essentials, built for every corner of your home.</p>
+</section>
+
+<section style="padding: 22px 22px 34px">
+<div style="display: flex; gap: 16px; align-items: center">
+<img src="assets/maker-saw.jpg" alt="Jacob Brennan at the saw" style="width: 112px; height: 140px; object-fit: cover; flex: none; display: block">
+<div><strong style="font-family: Fraunces, serif; font-size: 20px">Jacob Brennan</strong><div style="font-size: 13px; color: #5A4A3C; margin-bottom: 8px">Owner &amp; maker</div><p style="margin: 0; font-size: 15px; line-height: 1.5; font-style: italic; color: #2B2118">"[A line from Jacob on why he builds.]"</p></div>
 </div>
 </section>
 
-<section style="padding: 28px 20px">
-<h2 style="margin: 0 0 16px; font-family: Fraunces, serif; font-weight: 600; font-size: 24px">How we got here</h2>
-<div style="border-left: 2px solid #C9A57A; padding-left: 16px; display: flex; flex-direction: column; gap: 18px">
-<div><strong>[YEAR]</strong><div style="color: #5A4A3C; font-size: 15px">[First piece Jacob built]</div><div class="ph" style="height: 120px; margin-top: 8px">Old photo</div></div>
-<div><strong>[YEAR]</strong><div style="color: #5A4A3C; font-size: 15px">Moved into the shop</div></div>
-<div><strong>[YEAR]</strong><div style="color: #5A4A3C; font-size: 15px">First custom kitchen</div></div>
-<div><strong>[YEAR]</strong><div style="color: #5A4A3C; font-size: 15px">Online store launched</div></div>
+<section style="background: #EAE1D2; padding: 34px 22px">
+<p class="eyebrow">History</p>
+<h2 style="margin: 0 0 18px; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">How we got here</h2>
+<div style="border-left: 2px solid #C9A57A; padding-left: 18px; display: flex; flex-direction: column; gap: 22px">
+<div><div style="font-weight: 700; color: #8A5A1E">[Year]</div><strong>Where it started</strong><p style="margin: 4px 0 0; color: #5A4A3C; font-size: 15px; line-height: 1.55">[How Jacob got into woodworking.]</p></div>
+<div><div style="font-weight: 700; color: #8A5A1E">[Year]</div><strong>Maple Lane Millworks opens</strong><p style="margin: 4px 0 0; color: #5A4A3C; font-size: 15px; line-height: 1.55">[Where the name came from, first shop.]</p></div>
+<div><div style="font-weight: 700; color: #8A5A1E">[Year]</div><strong>First full kitchen</strong><p style="margin: 4px 0 0; color: #5A4A3C; font-size: 15px; line-height: 1.55">[The project that changed things.]</p></div>
+<div><div style="font-weight: 700; color: #8A5A1E">Today</div><strong>Kitchens, bars, built-ins and 100+ handmade pieces</strong><p style="margin: 4px 0 0; color: #5A4A3C; font-size: 15px; line-height: 1.55">Custom work for homes around Athens, and boards and trays shipped from the online shop.</p></div>
 </div>
 </section>
 
-<section style="background: #EAE1D2; padding: 28px 20px">
-<h2 style="margin: 0 0 12px; font-family: Fraunces, serif; font-weight: 600; font-size: 22px">Our promise</h2>
-<ul style="margin: 0; padding-left: 20px; line-height: 1.8; font-size: 15px">
-<li>Every board picked by hand</li><li>Food-safe finish [CONFIRM]</li><li>If it's not right, we'll make it right</li>
-</ul>
-<a href="shop.html" class="btn" style="background: #2B2118; color: #F5F0E7; margin-top: 16px">Shop the collection</a>
+<section style="background: #1E1610; color: #F5F0E7">
+<div style="position: relative; height: 440px; overflow: hidden">
+<video src="assets/reel3.mp4" poster="assets/reel3-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video>
+<div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(20,14,10,0) 70%, #1E1610 100%)"></div>
+</div>
+<div style="padding: 6px 22px 22px"><p class="eyebrow" style="color: #D9B98A">The shop</p><h2 style="margin: 0 0 14px; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Where it all gets built</h2></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0 22px 32px">
+<img src="assets/g-shop2.jpg" alt="Cabinet boxes in progress in the shop" style="width: 100%; height: 160px; object-fit: cover; display: block">
+<img src="assets/maker-shop.jpg" alt="A door being built" style="width: 100%; height: 160px; object-fit: cover; display: block">
+</div>
+</section>
+
+<section style="padding: 34px 22px">
+<p class="eyebrow">The family</p>
+<h2 style="margin: 0 0 6px; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Meet the shop crew</h2>
+<p style="margin: 0 0 18px; color: #5A4A3C; font-size: 15px">Every good shop has a supervisor.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<figure style="margin: 0"><img src="assets/g-pet1.jpg" alt="The shop dog sitting in the grass" style="width: 100%; height: 200px; object-fit: cover; display: block; border-radius: 4px"><figcaption style="padding-top: 8px"><strong>[Dog's name]</strong><div style="font-size: 13px; color: #5A4A3C">Head of quality control</div></figcaption></figure>
+<figure style="margin: 0"><img src="assets/g-pet2.jpg" alt="The shop dog relaxing in the shop" style="width: 100%; height: 200px; object-fit: cover; display: block; border-radius: 4px"><figcaption style="padding-top: 8px"><strong>On the job</strong><div style="font-size: 13px; color: #5A4A3C">Supervising from the shop floor</div></figcaption></figure>
+</div>
+<p style="margin: 14px 0 0; font-size: 13px; color: #6E5E50">[Add other family members, cats included, as photos come in.]</p>
+</section>
+
+<section style="background: #2B2118; color: #F5F0E7; padding: 32px 22px">
+<h2 style="margin: 0 0 14px; font-family: Fraunces, serif; font-weight: 600; font-size: 24px">See the work</h2>
+<div style="display: flex; gap: 10px">
+<a href="gallery.html" class="btn" style="flex: 1; background: #D9B98A; color: #1E1610">Gallery</a>
+<a href="shop.html" class="btn" style="flex: 1; border: 1.5px solid rgba(245,240,231,0.7); color: #F5F0E7">Shop</a>
+</div>
 </section>
 
 <footer style="background: #2B2118; color: #E6DCCB; padding: 32px 20px; font-size: 14px; line-height: 2">
 <div style="font-family: Fraunces, serif; font-size: 20px; color: #F5F0E7">Maple Lane Millworks</div>
-<div><a href="shop.html" style="color: #E6DCCB">Shop</a> · <a href="custom.html" style="color: #E6DCCB">Custom Work</a> · <a href="about.html" style="color: #E6DCCB">Our Story</a></div>
+<div><a href="shop.html" style="color: #E6DCCB">Shop</a> · <a href="custom.html" style="color: #E6DCCB">Custom Work</a> · <a href="about.html" style="color: #E6DCCB">Story</a></div>
 <div>maplelanemillworks222@gmail.com · [PHONE] · Athens, PA</div>
 <div>Facebook · Instagram · Shipping · Returns</div>
 </footer>
