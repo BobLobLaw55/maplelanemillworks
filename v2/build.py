@@ -109,6 +109,15 @@ const go=(id,spec)=>{{const el=document.getElementById(id);if(!el)return;el.addE
 {calls}
 </script>'''
 
+REELS_SCRIPT = """<script>
+const vids=[...document.querySelectorAll('.clips video')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.5});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)vids.forEach(v=>io.observe(v));
+const P=document.getElementById('player'),PV=document.getElementById('pv');
+document.getElementById('fullreel').onclick=()=>{P.classList.add('open');document.body.style.overflow='hidden';PV.play().catch(()=>{})};
+const shut=()=>{PV.pause();P.classList.remove('open');document.body.style.overflow=''};
+document.getElementById('pclose').onclick=shut;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&P.classList.contains('open'))shut()});
+</script>"""
 # ---------- home ----------
 home = head("Maple Lane Millworks | Custom cabinets and millwork, Athens, PA",
             "Custom kitchens, vanities, bars and built-ins, plus handmade cutting boards, from Jacob Brennan's shop in Athens, Pennsylvania.", three=True)
@@ -122,63 +131,43 @@ home += f'''<section class="hero"><div class="hero-in">
   </div>
 </div></section>
 
+<section class="band reels">
+  <div class="wrap">
+    <h2>In the shop</h2>
+    <div class="clips">
+      <figure><video src="assets/clip-cut.mp4" poster="assets/clip-cut.jpg" muted loop playsinline preload="none" aria-label="Milling and measuring parts"></video><figcaption>Milling</figcaption></figure>
+      <figure><video src="assets/clip-build.mp4" poster="assets/clip-build.jpg" muted loop playsinline preload="none" aria-label="Clamping and routing door panels"></video><figcaption>Assembly</figcaption></figure>
+      <figure><video src="assets/clip-door.mp4" poster="assets/clip-door.jpg" muted loop playsinline preload="none" aria-label="Close-up of a finished oak door and its hardware"></video><figcaption>Finished doors</figcaption></figure>
+    </div>
+    <button type="button" class="textlink" id="fullreel">Watch the full video with sound</button>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap">
     <h2>Recent work</h2>
-    <div class="jobs">
-      <article class="job wide">
-        {ba("assets/k13.jpg","assets/k12.jpg","Kitchen before: orange oak cabinets","Same kitchen after: new painted doors and drawer fronts")}
-        <h3>Kitchen refacing</h3>
-        <p class="said">“If you have old cabinets that are still in decent shape we can give them a face lift!”</p>
-        <p class="by">Jacob, on Facebook. New doors, drawer fronts and a few cabinets, then paint on the existing boxes. Drag the line to compare.</p>
-      </article>
-      <article class="job">
-        <img class="photo" src="assets/b3.jpg" alt="Custom black walnut bar" loading="lazy">
-        <h3>Black walnut bar</h3>
-        <p class="said">“The homeowners love enjoying a good cocktail around it!”</p>
-      </article>
-      <article class="job">
-        <img class="photo" src="assets/k1.jpg" alt="Farm style kitchen with barn wood island" loading="lazy">
-        <h3>Farm style kitchen</h3>
-        <p class="said">“The wood on the back of the island is from a barn on our property.”</p>
-      </article>
-    </div>
-    <p><a href="gallery.html">See all 14 projects with Jacob's notes</a></p>
+    <div class="mosaic"><a href="gallery.html#farm"><img src="assets/k1.jpg" alt="Farm style kitchen" loading="lazy"><span>Farm style kitchen</span></a><a href="gallery.html#refacing"><img src="assets/k12.jpg" alt="Kitchen refacing" loading="lazy"><span>Kitchen refacing</span></a><a href="gallery.html#walnut-bar"><img src="assets/b3.jpg" alt="Black walnut bar" loading="lazy"><span>Black walnut bar</span></a><a href="gallery.html#maple"><img src="assets/k7.jpg" alt="Maple kitchen" loading="lazy"><span>Maple kitchen</span></a><a href="gallery.html#lockers"><img src="assets/i2.jpg" alt="Locker cabinet" loading="lazy"><span>Locker cabinet</span></a><a href="gallery.html#cherry-vanity"><img src="assets/h1.jpg" alt="Cherry vanity" loading="lazy"><span>Cherry vanity</span></a><a href="gallery.html#mantel"><img src="assets/i4.jpg" alt="Mantel and built-ins" loading="lazy"><span>Mantel and built-ins</span></a><a href="gallery.html#table"><img src="assets/f1.jpg" alt="Mid-century table" loading="lazy"><span>Mid-century table</span></a><a href="gallery.html#pantry"><img src="assets/i3.jpg" alt="Pantry" loading="lazy"><span>Pantry</span></a></div>
+    <p style="margin-top:22px"><a href="gallery.html">See every project and the story behind it</a></p>
   </div>
 </section>
 
 <section class="band">
-  <div class="wrap">
-    <h2>Pick one up</h2>
-    <p class="lede">Boards and blocks from the same shop. Drag to turn it over and see the edges.</p>
-    <div class="split">
-      <div class="stage" id="lcb"><span class="hint">Drag to turn</span></div>
-      <div>
-        <h3 style="font-size:30px;margin:18px 0 6px">{BOARDS3D[0]["name"]}</h3>
-        <p class="price">{BOARDS3D[0]["price"]}</p>
-        <p class="quiet">{BOARDS3D[0]["text"]}</p>
-        <a class="buy" href="{STORE}{BOARDS3D[0]["h"]}">Buy on our store</a>
-      </div>
-    </div>
-    <h3 style="font-size:26px;margin:44px 0 14px">Charcuterie boards</h3>
-    <div class="rail">{"".join(card(*c) for c in CHARC)}</div>
-    <p style="margin-top:18px"><a href="shop.html">See everything in the shop</a></p>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap crewrow">
-    <figure class="crew"><img src="assets/pet2.jpg" alt="The shop dog sitting on the forklift seat" loading="lazy"></figure>
+  <div class="wrap split">
+    <div class="stage" id="lcb"><span class="hint">Drag to turn</span></div>
     <div>
-      <h2>The shop</h2>
-      <p class="measure">Every piece is cut, assembled and finished in our shop in Athens, then delivered. Some of the wood comes off our own property.</p>
-      <p class="measure quiet">The shop dog keeps an eye on things from the forklift.</p>
-      <p><a href="story.html">See the shop</a></p>
+      <h2 style="margin-top:20px">Boards and shelves</h2>
+      <p class="quiet">Cutting boards, charcuterie boards and shelves from the same shop.</p>
+      <a class="buy" href="shop.html">Visit the shop</a>
     </div>
   </div>
 </section>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Shop video">
+  <video id="pv" src="assets/reel-full.mp4" playsinline controls preload="none"></video>
+  <button type="button" id="pclose">Close</button>
+</div>
 '''
-home += tail("Home", BA_SCRIPT + mount_script(BOARDS3D[:1]))
+home += tail("Home", REELS_SCRIPT + mount_script(BOARDS3D[:1]))
 open("index.html", "w").write(home)
 
 # ---------- shop ----------
@@ -253,13 +242,6 @@ story += f'''<section class="wrap pagehead"><h1>The shop in Athens</h1><p class=
   <h2>Wood from home</h2>
   <p class="lede">The barn boards on the back of this kitchen island came off a barn on our property.</p>
   <img src="assets/k1.jpg" alt="Farm kitchen island with barn wood back panel" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover">
-</div></section>
-<section class="band"><div class="wrap">
-  <h2>The shop dog</h2>
-  <div class="pair crew">
-    <figure><img src="assets/pet2.jpg" alt="The shop dog on the forklift seat" loading="lazy"><figcaption>Supervising from the forklift</figcaption></figure>
-    <figure><img src="assets/pet1.jpg" alt="The shop dog sitting in the grass" loading="lazy"><figcaption>Off the clock</figcaption></figure>
-  </div>
 </div></section>
 '''
 story += tail("Story")
