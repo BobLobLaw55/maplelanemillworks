@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Custom work | Maple Lane Millworks</title>
+<meta name="description" content="Custom kitchens, vanities, bars, mudrooms, pantries and tables built in Athens, PA.">
+<meta name="theme-color" content="#2a221d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead"><a href="index.html"><img src="assets/logo.png" alt="Maple Lane Millworks home"></a></header>
+<main>
+<section class="wrap pagehead"><h1>Built for your house</h1><p class="measure">Cabinets and furniture sized to your room, built and finished in our shop, then installed.</p></section>
+<section class="band" style="border-top:0;padding-top:20px"><div class="wrap">
+<div class="grid"><a href="gallery.html#maple"><img class="photo" src="assets/k7.jpg" alt="Kitchens" loading="lazy"><strong>Kitchens</strong></a><a href="gallery.html#cherry-vanity"><img class="photo" src="assets/h1.jpg" alt="Vanities" loading="lazy"><strong>Vanities</strong></a><a href="gallery.html#walnut-bar"><img class="photo" src="assets/b3.jpg" alt="Bars" loading="lazy"><strong>Bars</strong></a><a href="gallery.html#lockers"><img class="photo" src="assets/i2.jpg" alt="Mudrooms and lockers" loading="lazy"><strong>Mudrooms and lockers</strong></a><a href="gallery.html#pantry"><img class="photo" src="assets/i3.jpg" alt="Pantries" loading="lazy"><strong>Pantries</strong></a><a href="gallery.html#table"><img class="photo" src="assets/f1.jpg" alt="Tables" loading="lazy"><strong>Tables</strong></a></div>
+</div></section>
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>How a project goes</h2>
+    <ol class="steps">
+      <li><strong>Send photos and rough measurements</strong>Text or email the space and what you have in mind.</li>
+      <li><strong>Talk it through with Jacob</strong>Wood, finish, layout and a price.</li>
+      <li><strong>We build it in the shop</strong>Cut, assembled and finished in Athens.</li>
+      <li><strong>Delivery and install</strong>“The last step was installing everything.”</li>
+    </ol>
+  </div>
+  <div>
+    <h3 style="font-size:28px;margin:24px 0 10px">Get started</h3>
+    <p class="quiet">The fastest way is a text with a couple of photos.</p>
+    <div class="actions">
+      <a class="main" href="sms:+16077421107">Text photos to Jacob</a>
+      <a href="tel:+16077421107">Call (607) 742-1107</a>
+      <a href="mailto:maplelanemillworks222@gmail.com?subject=Custom%20project">Email us</a>
+    </div>
+  </div>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2>Have old cabinets?</h2>
+  <p class="lede">If the boxes are still in decent shape, we can build new doors and drawer fronts and paint the rest. Drag the line.</p>
+  <div class="ba" tabindex="0" role="slider" aria-label="Drag to compare before and after" aria-valuemin="0" aria-valuemax="100"><img src="assets/k13.jpg" alt="Kitchen before refacing"><img class="after" src="assets/k12.jpg" alt="Kitchen after refacing"><span class="line"></span><span class="knob"></span><span class="tag l">Before</span><span class="tag r">After</span></div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <h2>Start a project</h2>
+    <p>Send a photo of the space and rough measurements. Jacob will get back to you with ideas and a price.</p>
+    <p><a href="tel:+16077421107">(607) 742-1107</a><br><a href="mailto:maplelanemillworks222@gmail.com">maplelanemillworks222@gmail.com</a><br>Athens, PA</p>
+  </div>
+</footer>
+<div class="tabs"><nav aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Home</a><a href="custom.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20h16M6 20V8h12v12M9 12h6"/></svg>Custom</a><a href="shop.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg>Shop</a><a href="gallery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Work</a><a href="story.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Story</a></nav></div>
+<script>
+document.querySelectorAll('.ba').forEach(ba=>{
+  const set=x=>{const r=ba.getBoundingClientRect();const p=Math.max(0,Math.min(100,(x-r.left)/r.width*100));ba.style.setProperty('--x',p+'%')};
+  let on=false;
+  ba.addEventListener('pointerdown',e=>{on=true;ba.setPointerCapture(e.pointerId);set(e.clientX)});
+  ba.addEventListener('pointermove',e=>{if(on)set(e.clientX)});
+  ba.addEventListener('pointerup',()=>on=false);ba.addEventListener('pointercancel',()=>on=false);
+  ba.addEventListener('keydown',e=>{const v=parseFloat(getComputedStyle(ba).getPropertyValue('--x'))||50;
+    if(e.key==='ArrowLeft')ba.style.setProperty('--x',Math.max(0,v-5)+'%');if(e.key==='ArrowRight')ba.style.setProperty('--x',Math.min(100,v+5)+'%')});
+});
+</script>
+</body>
+</html>
