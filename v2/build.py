@@ -274,9 +274,22 @@ for p in projects:
         p = re.sub(r'<div class="ba".*?</div><div class="toggle".*?</div>',
                    ba("assets/k13.jpg","assets/k12.jpg","Before: orange oak cabinets","After: painted cabinets and new doors"), p, flags=re.S)
     fixed.append(p)
-walk = g[g.index('<div class="walk"'):g.index('<script>')].replace('class="stage"', 'class="stage-w"')
-wscript = g[g.index('<script>'):g.index('</script>')+9]
-wscript = re.sub(r"const ba=.*?\n(?=const W=)", "", wscript, flags=re.S)
+walk = '''<div class="walk" id="walk" role="dialog" aria-modal="true" aria-label="Project photos">
+<div class="stage-w" id="stage"></div>
+<div class="head"><span id="wtitle"></span><button type="button" id="wclose">Close</button></div>
+<div class="foot"><button type="button" id="wprev">Back</button><span id="wcount"></span><button type="button" id="wnext">Next</button></div>
+</div>'''
+wscript = '''<script>
+const W=document.getElementById('walk'),S=document.getElementById('stage'),C=document.getElementById('wcount'),T=document.getElementById('wtitle');let list=[],i=0,opener=null;
+function draw(){[...S.children].forEach((im,k)=>im.classList.toggle('on',k===i));C.textContent=(list[i].label?list[i].label+', ':'')+'photo '+(i+1)+' of '+list.length}
+function open(items,title,el){opener=el;list=items;i=0;S.innerHTML='';items.forEach(it=>{const im=new Image();im.src=it.src;im.alt=title+(it.label?' ('+it.label.toLowerCase()+')':'');S.appendChild(im)});T.textContent=title;W.classList.add('open');document.body.style.overflow='hidden';draw();document.getElementById('wclose').focus()}
+function step(d){i=(i+d+list.length)%list.length;draw()}
+function close(){W.classList.remove('open');document.body.style.overflow='';opener&&opener.focus()}
+document.querySelectorAll('[data-walk]').forEach(el=>el.addEventListener('click',()=>open(JSON.parse(el.dataset.walk),el.dataset.title,el)));
+wnext.onclick=()=>step(1);wprev.onclick=()=>step(-1);wclose.onclick=close;
+document.addEventListener('keydown',e=>{if(!W.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let x0=null;S.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});S.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)step(dx<0?1:-1);x0=null});
+</script>'''
 gal = head("Our work | Maple Lane Millworks", "Kitchens, bars, vanities and built-ins from Maple Lane Millworks, with Jacob's notes on each one.")
 gal += '<section class="wrap pagehead"><h1>Our work</h1><p class="measure">Kitchens, bars, vanities and built-ins from the shop, with Jacob\'s own notes from Facebook. Tap a photo to see the rest.</p></section>\n'
 gal += "\n".join(fixed) + "\n" + walk
