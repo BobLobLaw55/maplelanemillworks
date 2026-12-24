@@ -53,16 +53,10 @@
 
 <section class="goods" id="shop">
   <div class="wrap">
-    <div>
-      <h2>Boards and shelves</h2>
-      <p class="lede">Smaller pieces made between cabinet jobs. These are Jacob's own photos. Drag across the picture to see each side.</p>
-      <div class="turn" id="turn" tabindex="0" aria-label="Product photos. Use left and right arrow keys to see other sides."></div>
-      <p class="turn-hint" id="count" aria-live="polite"></p>
-    </div>
-    <div>
-      <ul class="choose" id="choose"></ul>
-      <a class="shoplink" id="buy" href="https://maplelanemillworks.com/collections/all">Buy this on our store</a>
-    </div>
+    <h2>Boards, trays and shelves</h2>
+    <p class="lede">Handmade in the same shop in Athens. Sold on our online store.</p>
+    <div class="cards"><a class="card" href="../serving-trays.html"><img src="assets/t-walnut.jpg" alt="Serving trays" loading="lazy"><strong>Serving trays</strong><span>7 woods · from $55</span></a><a class="card" href="../shop.html"><img src="assets/c-charcuterie.jpg" alt="Charcuterie boards" loading="lazy"><strong>Charcuterie boards</strong><span>7 woods · from $45</span></a><a class="card" href="../shop.html"><img src="assets/c-cutting.jpg" alt="Cutting boards" loading="lazy"><strong>Cutting boards</strong><span>Small to XL · from $45</span></a><a class="card" href="../shop.html"><img src="assets/c-cheese.jpg" alt="Cheese blocks" loading="lazy"><strong>Cheese blocks</strong><span>One of a kind · from $30</span></a><a class="card" href="../shop.html"><img src="assets/c-towel.jpg" alt="Towel bars" loading="lazy"><strong>Towel bars</strong><span>12", 24", 36" · from $20</span></a><a class="card" href="../shop.html"><img src="assets/c-peg.jpg" alt="Shelving and racks" loading="lazy"><strong>Shelving and racks</strong><span>Peg shelves, racks · from $20</span></a></div>
+    <p><a href="../shop.html">See all 108 pieces</a></p>
   </div>
 </section>
 
@@ -111,30 +105,6 @@ document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 });
 
-const items=[
- {k:'charcuterie',n:4,name:'Black walnut serving board',price:'from $80',h:'black-walnut-charcuterie-board'},
- {k:'embellished',n:3,name:'Embellished walnut cutting board',price:'from $160',h:'embellished-black-walnut-cutting-board'},
- {k:'cheese',n:3,name:'Cheese block',price:'$50',h:'cheese-block-2'},
- {k:'peg',n:3,name:'Walnut hanging peg shelf',price:'from $40',h:'black-walnut-hanging-peg-shelf'},
- {k:'towel',n:4,name:'Walnut towel bar',price:'from $40',h:'black-walnut-towel-bar'},
- {k:'rack',n:3,name:'Cherry hanging rack',price:'from $25',h:'cherry-hanging-rack'}];
-const turn=document.getElementById('turn'),count=document.getElementById('count'),list=document.getElementById('choose'),buy=document.getElementById('buy');
-let cur=0,view=0,imgs=[];
-function show(v){view=(v+imgs.length)%imgs.length;imgs.forEach((im,i)=>im.classList.toggle('on',i===view));count.textContent=`View ${view+1} of ${imgs.length}`}
-function load(i){
-  cur=i;const it=items[i];turn.innerHTML='';
-  imgs=[...Array(it.n)].map((_,j)=>{const im=new Image();im.src=`assets/turn/${it.k}-${j}.jpg`;im.alt=`${it.name}, view ${j+1}`;turn.appendChild(im);return im});
-  show(0);buy.href='https://maplelanemillworks.com/products/'+it.h;
-  [...list.children].forEach((li,j)=>li.firstChild.setAttribute('aria-current',j===i));
-}
-items.forEach((it,i)=>{const li=document.createElement('li');li.innerHTML=`<button type="button">${it.name}<span>${it.price}</span></button>`;li.firstChild.onclick=()=>load(i);list.appendChild(li)});
-let x0=null,v0=0;
-turn.addEventListener('pointerdown',e=>{x0=e.clientX;v0=view;turn.setPointerCapture(e.pointerId)});
-turn.addEventListener('pointermove',e=>{if(x0===null)return;const step=Math.round((e.clientX-x0)/(turn.clientWidth/ (imgs.length+1)));show(v0-step)});
-turn.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)<6)show(view+1);x0=null});
-turn.addEventListener('pointercancel',()=>x0=null);
-turn.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(view+1);if(e.key==='ArrowLeft')show(view-1)});
-load(0);
 </script>
 </body>
 </html>
