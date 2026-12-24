@@ -2,134 +2,139 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Maple Lane Millworks — Custom cabinetry and millwork in Athens, PA</title>
-<meta name="description" content="Custom kitchens, bars, vanities and built-ins, plus handmade hardwood boards and trays, from Maple Lane Millworks in Athens, PA.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maple Lane Millworks | Custom cabinets and millwork, Athens, PA</title>
+<meta name="description" content="Custom kitchens, vanities, built-ins and cutting boards, built by hand in Athens, Pennsylvania.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
 <body>
-<header class="top"><a href="index.html" aria-label="Maple Lane Millworks home"><img src="assets/logo.png" alt="Maple Lane Millworks"></a></header>
+<header class="masthead"><img src="assets/logo.png" alt="Maple Lane Millworks"></header>
 
-<div class="hero">
-  <img src="assets/k7.jpg" alt="Custom maple kitchen with a dark-stained island and wood countertop">
-  <div class="copy">
-    <h1>Kitchens, bars and built-ins, made by hand in Athens, PA.</h1>
-    <div class="links"><a class="go" href="../custom.html">Plan your project</a><a class="go" href="gallery.html">See the work</a></div>
+<main>
+<img class="hero-photo" src="assets/k1.jpg" alt="Farm style kitchen with barn door drawer fronts and wood counter tops">
+<section class="wrap intro">
+  <div>
+    <h1>Cabinets and millwork, built in our shop in Athens, PA</h1>
+    <p>Kitchens, vanities, bars, mudrooms and pantries, made to fit your house. We build it, finish it and can install it.</p>
   </div>
-</div>
-
-<section>
-  <div class="wrap split feature">
-    <img src="assets/k1.jpg" alt="Farm style kitchen with barn door style cabinet fronts and a wood countertop island">
-    <div class="text">
-      <h2>The farm kitchen</h2>
-      <blockquote>“The wood on the back of the island is from a barn on our property. It’s nice to see it be put to use.”</blockquote>
-      <p class="who">Jacob Brennan, on a farm style kitchen with barn door fronts and wood countertops</p>
-      <a class="go" href="gallery.html#farm">Walk through it</a>
-    </div>
+  <div>
+    <a class="call" href="tel:+16077421107">(607) 742-1107<small>Call or text Jacob about your project</small></a>
+    <p class="or">Or email <a href="mailto:maplelanemillworks222@gmail.com">maplelanemillworks222@gmail.com</a></p>
   </div>
 </section>
 
-<section class="tight">
-  <div class="wrap split flip feature">
-    <div>
-      <div class="ba" id="ba"><img src="assets/k13.jpg" alt="The kitchen before: orange oak cabinets"><img class="after" src="assets/k12.jpg" alt="The kitchen after: painted white shaker cabinets and new doors"></div>
-      <div class="switch" role="group" aria-label="Before and after"><button type="button" class="on" data-s="before">Before</button><button type="button" data-s="after">After</button></div>
-    </div>
-    <div class="text">
-      <h2>Same kitchen, new life</h2>
-      <p class="quiet" style="margin-bottom:22px">New doors, new drawer fronts, a few new cabinets, and the existing boxes painted. Refacing keeps what’s still sound and replaces what isn’t.</p>
-      <a class="go" href="gallery.html#refacing">See the full job</a>
-    </div>
-  </div>
-</section>
-
-<section class="viewer">
-  <div class="wrap split">
-    <canvas id="v3d" aria-label="3D model. Drag to turn it."></canvas>
-    <div>
-      <h2>Pick one up</h2>
-      <p class="quiet" style="margin-bottom:22px">Drag to turn it over. The grain on every model comes from Jacob’s own boards.</p>
-      <div class="pick" id="prod"></div>
-      <div class="pick small" id="woods"></div>
-      <div class="pick small" id="sizes"></div>
-      <div class="price" id="price"></div>
-      <a class="go" href="../shop.html">Shop the collection</a>
-    </div>
-  </div>
-</section>
-
-<section>
+<section class="work">
   <div class="wrap">
-    <h2 style="margin-bottom:34px">For every day</h2>
-    <div class="shop">
-      <a href="../shop.html"><img src="assets/s-embellished.jpg" alt="Embellished black walnut cutting board"><h3>Embellished Walnut Board</h3><span>$160</span></a>
-      <a href="../shop.html"><img src="assets/s-charcuterie.jpg" alt="Black walnut charcuterie board with handles"><h3>Charcuterie Board</h3><span>From $45</span></a>
-      <a href="../shop.html"><img src="assets/s-cheese.jpg" alt="End grain cheese block"><h3>Cheese Block</h3><span>From $30</span></a>
-      <a href="../shop.html"><img src="assets/s-peg.jpg" alt="Walnut hanging peg shelf"><h3>Peg Shelf</h3><span>From $20</span></a>
+    <h2>Recent work</h2>
+    <div class="jobs">
+      <article class="job wide">
+        <div class="ba" id="ba"><img src="assets/k13.jpg" alt="Kitchen before: orange oak cabinets"><img class="after" src="assets/k12.jpg" alt="Kitchen after refacing: new painted doors and drawer fronts"></div>
+        <div class="toggle" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-v="before">Before</button><button type="button" aria-pressed="false" data-v="after">After</button></div>
+        <h3>Kitchen refacing</h3>
+        <p class="said">“If you have old cabinets that are still in decent shape we can give them a face lift!”</p>
+        <p class="by">Jacob, on Facebook. New doors, drawer fronts and a few cabinets, then paint on the existing boxes.</p>
+      </article>
+      <article class="job">
+        <img class="photo" src="assets/b3.jpg" alt="Custom black walnut bar" loading="lazy">
+        <h3>Black walnut bar</h3>
+        <p class="said">“The homeowners love enjoying a good cocktail around it!”</p>
+      </article>
+      <article class="job">
+        <img class="photo" src="assets/i2.jpg" alt="Locker cabinet with bench and drawers" loading="lazy">
+        <h3>Locker cabinet</h3>
+        <p class="said">8 feet tall, 6½ feet wide, with 27-inch drawers in the base for shoes.</p>
+      </article>
+    </div>
+    <p><a href="gallery.html">See all 14 projects with Jacob's notes</a></p>
+  </div>
+</section>
+
+<section class="goods" id="shop">
+  <div class="wrap">
+    <div>
+      <h2>Boards and shelves</h2>
+      <p class="lede">Smaller pieces made between cabinet jobs. These are Jacob's own photos. Drag across the picture to see each side.</p>
+      <div class="turn" id="turn" tabindex="0" aria-label="Product photos. Use left and right arrow keys to see other sides."></div>
+      <p class="turn-hint" id="count" aria-live="polite"></p>
+    </div>
+    <div>
+      <ul class="choose" id="choose"></ul>
+      <a class="shoplink" id="buy" href="https://maplelanemillworks.com/collections/all">Buy this on our store</a>
     </div>
   </div>
 </section>
 
 <section class="film">
   <div class="wrap">
-    <h2>From the shop</h2>
-    <video src="assets/loop3.mp4" poster="assets/reel3-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Maple Lane Millworks shop film"></video>
+    <div>
+      <h2>In the shop</h2>
+      <p class="measure">“Sometimes our shop seems big. Sometimes not so much.” Everything is cut, assembled and finished here, then delivered.</p>
+    </div>
+    <video src="assets/loop3.mp4" poster="assets/reel3-poster.jpg" muted loop playsinline controls preload="none"></video>
   </div>
 </section>
 
-<section>
-  <div class="wrap story">
-    <img src="assets/maker-saw.jpg" alt="Jacob Brennan at the table saw">
+<section class="about">
+  <div class="wrap">
+    <img src="assets/maker-saw.jpg" alt="Jacob cutting a board on the table saw" loading="lazy">
     <div>
-      <h2>A small shop in Athens, PA</h2>
-      <p class="quiet" style="margin-bottom:22px">Maple Lane Millworks is Jacob Brennan’s cabinet-making and architectural millwork shop. Cabinets, doors, molding and handmade essentials, built for every corner of your home.</p>
-      <a class="go" href="../about.html">Read the story</a>
+      <h2>Jacob Brennan</h2>
+      <p class="measure">Maple Lane Millworks is a small family shop in Athens, Pennsylvania. Some of the wood comes off our own property, like the barn boards on the back of the farm kitchen island.</p>
+      <p><a href="../about.html">Read the full story</a></p>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
-    <b>Maple Lane Millworks</b>
-    Athens, PA<br>
-    <a href="tel:+16077421107">(607) 742-1107</a><br>
-    <a href="mailto:maplelanemillworks222@gmail.com">maplelanemillworks222@gmail.com</a>
+    <h2>Start a project</h2>
+    <p>Send a photo of the space and rough measurements. Jacob will get back to you with ideas and a price.</p>
+    <p><a href="tel:+16077421107">(607) 742-1107</a><br><a href="mailto:maplelanemillworks222@gmail.com">maplelanemillworks222@gmail.com</a><br>Athens, PA</p>
   </div>
 </footer>
 
 <div class="tabs"><nav aria-label="Main">
-  <a href="index.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Home</a>
-  <a href="../custom.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="4" y="3" width="16" height="18"/><path d="M4 12h16M12 3v18"/></svg>Custom</a>
-  <a href="../shop.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1.5 12h-11z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Shop</a>
-  <a href="gallery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 15l5-5 5 5 3-3 5 5"/></svg>Gallery</a>
-  <a href="../about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg>Story</a>
+  <a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Home</a>
+  <a href="../custom.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V8h12v12M9 12h6"/></svg>Custom</a>
+  <a href="#shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg>Shop</a>
+  <a href="gallery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Work</a>
+  <a href="../about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Story</a>
 </nav></div>
 
-<script type="module">
-import { mountViewer, PRODUCTS, WOOD_NAMES, PRICES } from './viewer.js';
-const v = mountViewer(document.getElementById('v3d'));
-const st = { id: 'board', sp: 'walnut', si: 0 };
-const $ = id => document.getElementById(id);
-function row(el, items, cur, fn){ el.innerHTML=''; items.forEach(([k,label])=>{ const b=document.createElement('button'); b.type='button'; b.textContent=label; if(k===cur) b.className='on'; b.onclick=()=>fn(k); el.appendChild(b); }); }
-function render(){
-  const P = PRODUCTS[st.id];
-  row($('prod'), Object.entries(PRODUCTS).map(([k,p])=>[k,p.name]), st.id, k=>{ st.id=k; st.si=0; if(!PRODUCTS[k].woods.includes(st.sp)) st.sp='walnut'; render(); });
-  row($('woods'), P.woods.map(w=>[w,WOOD_NAMES[w]]), st.sp, k=>{ st.sp=k; render(); });
-  row($('sizes'), P.sizes.map((s,i)=>[i,s[0]]), st.si, k=>{ st.si=k; render(); });
-  const pr = PRICES[st.id][st.sp][st.si]; $('price').textContent = '$' + (pr % 1 ? pr.toFixed(2) : pr);
-  v.show(st.id, st.sp, st.si);
-}
-render();
-</script>
 <script>
-(function(){var ba=document.getElementById('ba');document.querySelectorAll('.switch button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.switch button').forEach(function(x){x.classList.toggle('on',x===b)});ba.classList.toggle('show-after',b.dataset.s==='after')}});
-var v=document.querySelector('video');if(!v)return;function go(){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
-go();new IntersectionObserver(function(e){if(e[0].isIntersecting&&v.paused)go()},{threshold:.3}).observe(v);
-window.addEventListener('touchstart',function f(){if(v.paused)go();window.removeEventListener('touchstart',f)},{passive:true});})();
+const ba=document.getElementById('ba');
+document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
+  ba.classList.toggle('after-on',b.dataset.v==='after');
+  document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+});
+
+const items=[
+ {k:'charcuterie',n:4,name:'Black walnut serving board',price:'from $80',h:'black-walnut-charcuterie-board'},
+ {k:'embellished',n:3,name:'Embellished walnut cutting board',price:'from $160',h:'embellished-black-walnut-cutting-board'},
+ {k:'cheese',n:3,name:'Cheese block',price:'$50',h:'cheese-block-2'},
+ {k:'peg',n:3,name:'Walnut hanging peg shelf',price:'from $40',h:'black-walnut-hanging-peg-shelf'},
+ {k:'towel',n:4,name:'Walnut towel bar',price:'from $40',h:'black-walnut-towel-bar'},
+ {k:'rack',n:3,name:'Cherry hanging rack',price:'from $25',h:'cherry-hanging-rack'}];
+const turn=document.getElementById('turn'),count=document.getElementById('count'),list=document.getElementById('choose'),buy=document.getElementById('buy');
+let cur=0,view=0,imgs=[];
+function show(v){view=(v+imgs.length)%imgs.length;imgs.forEach((im,i)=>im.classList.toggle('on',i===view));count.textContent=`View ${view+1} of ${imgs.length}`}
+function load(i){
+  cur=i;const it=items[i];turn.innerHTML='';
+  imgs=[...Array(it.n)].map((_,j)=>{const im=new Image();im.src=`assets/turn/${it.k}-${j}.jpg`;im.alt=`${it.name}, view ${j+1}`;turn.appendChild(im);return im});
+  show(0);buy.href='https://maplelanemillworks.com/products/'+it.h;
+  [...list.children].forEach((li,j)=>li.firstChild.setAttribute('aria-current',j===i));
+}
+items.forEach((it,i)=>{const li=document.createElement('li');li.innerHTML=`<button type="button">${it.name}<span>${it.price}</span></button>`;li.firstChild.onclick=()=>load(i);list.appendChild(li)});
+let x0=null,v0=0;
+turn.addEventListener('pointerdown',e=>{x0=e.clientX;v0=view;turn.setPointerCapture(e.pointerId)});
+turn.addEventListener('pointermove',e=>{if(x0===null)return;const step=Math.round((e.clientX-x0)/(turn.clientWidth/ (imgs.length+1)));show(v0-step)});
+turn.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)<6)show(view+1);x0=null});
+turn.addEventListener('pointercancel',()=>x0=null);
+turn.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(view+1);if(e.key==='ArrowLeft')show(view-1)});
+load(0);
 </script>
 </body>
 </html>
